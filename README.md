@@ -55,10 +55,5 @@ node bullmq/worker.js
 - `bullmq/queue.js` and `bullmq/scheduler.js` are available but not required — ignore them unless you need delayed scheduling.
 - `producer.js` currently contains placeholder timestamps (`alignedStart`, `todayMidnight`) and commented-out `getTokenCreationTimestamp` logic; update those values to use dynamic creation timestamps if you want precise historical coverage.
 
-**Next steps I can do for you**
-- Add `npm` scripts to `package.json` for starting producer/worker.
-- Create a `.env.example` showing the required environment variables.
-- Replace the hardcoded date ranges in `bullmq/producer.js` with dynamic `getTokenCreationTimestamp` logic.
-
 --
 This `README2.md` focuses on the hourly `historical-price-getter` pipeline and gives a concise, file-level map for maintainers. If you want, I can also produce a short runbook for debugging failed jobs.
